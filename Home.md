@@ -1,5 +1,8 @@
 # Alien::libmaxminddb
 
+[![Workflow Status](https://github.com/voegelas/Alien-libmaxminddb/actions/workflows/linux.yml/badge.svg)](https://github.com/voegelas/Alien-libmaxminddb/actions)
+[![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/github/voegelas/Alien-libmaxminddb)](https://ci.appveyor.com/project/voegelas/alien-libmaxminddb)
+
 A Perl module that finds or downloads and installs the C library [libmaxminddb](https://github.com/maxmind/libmaxminddb).
 
 - [Documentation](https://metacpan.org/pod/Alien::libmaxminddb)
