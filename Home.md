@@ -2,6 +2,7 @@
 
 [![Workflow Status](https://github.com/voegelas/Alien-libmaxminddb/actions/workflows/linux.yml/badge.svg)](https://github.com/voegelas/Alien-libmaxminddb/actions)
 [![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/github/voegelas/Alien-libmaxminddb)](https://ci.appveyor.com/project/voegelas/alien-libmaxminddb)
+[![Coverage Status](https://coveralls.io/repos/github/voegelas/Alien-libmaxminddb/badge.svg?branch=main)](https://coveralls.io/github/voegelas/Alien-libmaxminddb?branch=main)
 
 A Perl module that finds or downloads and installs the C library [libmaxminddb](https://github.com/maxmind/libmaxminddb).
 
